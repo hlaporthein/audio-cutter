@@ -2,6 +2,8 @@
 
 Trim MP3 and WAV files, preview your selection, and export it as a new clip.
 
+![Audio Cutter on macOS with a demo MP3 loaded, a highlighted waveform selection, and controls for trimming and exporting.](docs/images/audio-cutter-waveform.png)
+
 **[Download Audio Cutter v1.0.1 for Mac](https://github.com/hlaporthein/audio-cutter/releases/download/v1.0.1/Audio-Cutter-v1.0.1-macOS-universal.zip)** · [Latest release](https://github.com/hlaporthein/audio-cutter/releases/latest)
 
 Requires macOS 14 or later. Works on Apple silicon and Intel Macs.
