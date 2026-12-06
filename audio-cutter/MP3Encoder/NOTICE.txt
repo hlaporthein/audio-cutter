@@ -1,0 +1,12 @@
+This app uses the LAME 3.100 MP3 encoder.
+LAME project: https://lame.sourceforge.io/
+The bundled C sources and headers come from the LAME 3.100 release:
+https://deb.debian.org/debian/pool/main/l/lame/lame_3.100.orig.tar.gz
+
+The app uses the portable C encoder with the optional decoder and
+architecture-specific assembly disabled. config.h was generated with
+./configure --disable-decoder --disable-frontend --disable-shared.
+
+The bundled sources include local fixes for Clang diagnostics and integer bounds.
+
+See LAME-COPYING.txt and LAME-LICENSE.txt for the upstream terms.
